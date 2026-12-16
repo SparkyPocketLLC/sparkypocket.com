@@ -7,7 +7,7 @@ The Sparky Pocket website: plain HTML and CSS, no build step. Hosted on GitHub P
 | File | What it is |
 | --- | --- |
 | `index.html` | Home page: download buttons, tools, beta instructions, feedback |
-| `privacy.html` | Privacy policy (draft until reviewed by a lawyer) |
+| `privacy.html` | Privacy policy (update it if the app adds ads, analytics or accounts) |
 | `terms.html` | Terms of use, copied from `src/data/legalText.ts` in the app repo |
 | `404.html` | Page shown for a wrong address |
 | `assets/site.css` | All styles; colors match `src/theme/theme.ts` in the app |
