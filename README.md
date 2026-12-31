@@ -12,6 +12,7 @@ The Sparky Pocket website: plain HTML and CSS, no build step. Hosted on GitHub P
 | `404.html` | Page shown for a wrong address |
 | `assets/site.css` | All styles; colors match `src/theme/theme.ts` in the app |
 | `CNAME` | Tells GitHub Pages to serve the site at sparkypocket.com |
+| `googled7e8d30ded12dcff.html` | Proves to Google that we own the site. Keep it, or verification is lost |
 
 ## Links to fill in later
 
