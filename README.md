@@ -17,7 +17,7 @@ The Sparky Pocket website: plain HTML and CSS, no build step. Hosted on GitHub P
 
 Search `index.html` for these comments:
 
-- `BETA LINK`: the TestFlight public link and the Google Play testing link.
+- `BETA LINK`: the Google Play testing link (the TestFlight link is already in).
 - `STORE LINK`: the App Store and Google Play listings, at launch. Swap in Apple's and Google's official badges then.
 - `REVIEW LINKS`: the store review links, at launch.
 
